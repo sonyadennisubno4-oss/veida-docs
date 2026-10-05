@@ -1,0 +1,23 @@
+site_name: Veida SDKs - free image generation with no API key
+site_url: https://veida.readthedocs.io/
+repo_url: https://github.com/hanshs474/veida-docs
+site_description: Generate images from Python, JavaScript, Go, Rust, Ruby, PHP, Java, .NET and more against the free tier of veida.ai, with no key and no account.
+theme: readthedocs
+nav:
+  - Overview: index.md
+  - SDKs:
+      - Python: sdk/python.md
+      - JavaScript and TypeScript: sdk/javascript.md
+      - Go: sdk/go.md
+      - Rust: sdk/rust.md
+      - Ruby: sdk/ruby.md
+      - PHP: sdk/php.md
+      - Java: sdk/java.md
+      - Clojure: sdk/clojure.md
+      - .NET: sdk/dotnet.md
+      - Dart and Flutter: sdk/dart.md
+      - Elixir: sdk/elixir.md
+      - Lua: sdk/lua.md
+      - R: sdk/r.md
+  - Raw HTTP: http.md
+  - Limits and pricing: limits.md
