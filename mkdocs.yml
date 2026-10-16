@@ -19,5 +19,7 @@ nav:
       - Elixir: sdk/elixir.md
       - Lua: sdk/lua.md
       - R: sdk/r.md
+  - Integrations:
+      - LangChain: integrations/langchain.md
   - Raw HTTP: http.md
   - Limits and pricing: limits.md
