@@ -19,3 +19,5 @@ Signing in on veida.ai removes the watermark and opens the larger models, among 
 [Seedream 5.0 Lite](https://veida.ai/image/seedream-5-lite?utm_source=readthedocs&utm_medium=docs).
 Current plans are on the [pricing page](https://veida.ai/pricing?utm_source=readthedocs&utm_medium=docs);
 prompt examples are in the [prompt library](https://veida.ai/image/prompts?utm_source=readthedocs&utm_medium=docs).
+
+For tracked ChatGPT Plus daily caps, GPT Image 2.5 free limits and API reseller cost, and the 12-vendor unlimited plan audit, see [ChatGPT image limits & plans](chatgpt-image-limits-and-plans.md).

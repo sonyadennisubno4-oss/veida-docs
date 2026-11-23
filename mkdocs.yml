@@ -23,3 +23,4 @@ nav:
       - LangChain: integrations/langchain.md
   - Raw HTTP: http.md
   - Limits and pricing: limits.md
+  - ChatGPT image limits & plans: chatgpt-image-limits-and-plans.md
