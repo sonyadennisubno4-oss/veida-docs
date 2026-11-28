@@ -131,7 +131,7 @@ request is fine.
 | `nano-banana-2-1` | Nano Banana 2.1 | ✓ | ✓ |
 | `nano-banana-2` | Nano Banana 2 | ✓ | ✓ |
 | `nano-banana-2-lite` | Nano Banana 2 Lite | ✓ | ✓ |
-| `nano-banana-pro` | Nano Banana Pro | ✓ | |
+| `nano-banana-pro` | Nano Banana Pro | ✓ | ✓ |
 | `seedream-5-5` | Seedream 5.5 | ✓ | ✓ |
 | `seedream-5-pro` | Seedream 5.0 Pro | ✓ | |
 | `seedream-5-lite` | Seedream 5.0 Lite | ✓ | ✓ |
