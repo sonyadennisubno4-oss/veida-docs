@@ -22,5 +22,6 @@ nav:
   - Integrations:
       - LangChain: integrations/langchain.md
   - Raw HTTP: http.md
+  - Account API (your plan): account-api.md
   - Limits and pricing: limits.md
   - ChatGPT image limits & plans: chatgpt-image-limits-and-plans.md

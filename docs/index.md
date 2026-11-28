@@ -33,3 +33,6 @@ Every client does the same three things:
 
 No language on the list? The protocol is two calls; see [Raw HTTP](http.md).
 For agents there is an [MCP server](https://www.npmjs.com/package/veida-mcp).
+
+Have a Veida account? The [Account API](account-api.md) is the same two calls with your API key:
+every model on the site, editing from your own photos, and on Plus, Pro and Max every picture uncounted.

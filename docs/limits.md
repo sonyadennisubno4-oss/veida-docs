@@ -17,6 +17,7 @@ Signing in on veida.ai removes the watermark and opens the larger models, among 
 [GPT Image 2](https://veida.ai/image/gpt-image-2?utm_source=readthedocs&utm_medium=docs),
 [Nano Banana 2](https://veida.ai/image/nano-banana-2?utm_source=readthedocs&utm_medium=docs) and
 [Seedream 5.0 Lite](https://veida.ai/image/seedream-5-lite?utm_source=readthedocs&utm_medium=docs).
+The same models answer your own API key; see the [Account API](account-api.md).
 Current plans are on the [pricing page](https://veida.ai/pricing?utm_source=readthedocs&utm_medium=docs);
 prompt examples are in the [prompt library](https://veida.ai/image/prompts?utm_source=readthedocs&utm_medium=docs).
 
