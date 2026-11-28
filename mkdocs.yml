@@ -1,6 +1,6 @@
 site_name: Veida SDKs - free image generation with no API key
 site_url: https://veida.readthedocs.io/
-repo_url: https://github.com/hanshs474/veida-docs
+repo_url: https://github.com/sonyadennisubno4-oss/veida-docs
 site_description: Generate images from Python, JavaScript, Go, Rust, Ruby, PHP, Java, .NET and more against the free tier of veida.ai, with no key and no account.
 theme: readthedocs
 nav:
