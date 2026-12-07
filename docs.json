@@ -1,0 +1,94 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "Veida AI Docs",
+  "description": "Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card.",
+  "theme": {
+    "primary": "#2563EB"
+  },
+  "social": {
+    "github": "sonyadennisubno4-oss/veida-docs"
+  },
+  "sidebar": [
+    [
+      "Overview",
+      "/"
+    ],
+    [
+      "Raw HTTP API",
+      "/http"
+    ],
+    [
+      "Account API",
+      "/account-api"
+    ],
+    [
+      "Limits and Pricing",
+      "/limits"
+    ],
+    [
+      "ChatGPT Image Limits & Plans",
+      "/chatgpt-image-limits-and-plans"
+    ],
+    [
+      "LangChain Integration",
+      "/integrations/langchain"
+    ],
+    [
+      "SDKs",
+      [
+        [
+          "Python",
+          "/sdk/python"
+        ],
+        [
+          "JavaScript & TypeScript",
+          "/sdk/javascript"
+        ],
+        [
+          "Go",
+          "/sdk/go"
+        ],
+        [
+          "Rust",
+          "/sdk/rust"
+        ],
+        [
+          "Ruby",
+          "/sdk/ruby"
+        ],
+        [
+          "PHP",
+          "/sdk/php"
+        ],
+        [
+          "Java",
+          "/sdk/java"
+        ],
+        [
+          "Clojure",
+          "/sdk/clojure"
+        ],
+        [
+          ".NET",
+          "/sdk/dotnet"
+        ],
+        [
+          "Dart & Flutter",
+          "/sdk/dart"
+        ],
+        [
+          "Elixir",
+          "/sdk/elixir"
+        ],
+        [
+          "Lua",
+          "/sdk/lua"
+        ],
+        [
+          "R",
+          "/sdk/r"
+        ]
+      ]
+    ]
+  ]
+}
