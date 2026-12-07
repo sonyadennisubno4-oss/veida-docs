@@ -14,81 +14,8 @@
       "/"
     ],
     [
-      "Raw HTTP API",
-      "/http"
-    ],
-    [
-      "Account API",
-      "/account-api"
-    ],
-    [
-      "Limits and Pricing",
-      "/limits"
-    ],
-    [
-      "ChatGPT Image Limits & Plans",
-      "/chatgpt-image-limits-and-plans"
-    ],
-    [
-      "LangChain Integration",
-      "/integrations/langchain"
-    ],
-    [
-      "SDKs",
-      [
-        [
-          "Python",
-          "/sdk/python"
-        ],
-        [
-          "JavaScript & TypeScript",
-          "/sdk/javascript"
-        ],
-        [
-          "Go",
-          "/sdk/go"
-        ],
-        [
-          "Rust",
-          "/sdk/rust"
-        ],
-        [
-          "Ruby",
-          "/sdk/ruby"
-        ],
-        [
-          "PHP",
-          "/sdk/php"
-        ],
-        [
-          "Java",
-          "/sdk/java"
-        ],
-        [
-          "Clojure",
-          "/sdk/clojure"
-        ],
-        [
-          ".NET",
-          "/sdk/dotnet"
-        ],
-        [
-          "Dart & Flutter",
-          "/sdk/dart"
-        ],
-        [
-          "Elixir",
-          "/sdk/elixir"
-        ],
-        [
-          "Lua",
-          "/sdk/lua"
-        ],
-        [
-          "R",
-          "/sdk/r"
-        ]
-      ]
+      "Hosted MCP Server",
+      "/mcp"
     ]
   ]
 }
