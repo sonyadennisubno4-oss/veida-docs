@@ -31,8 +31,20 @@ Every client does the same three things:
 | Lua | `luarocks install veida` | [Lua](sdk/lua.md) |
 | R | `hanshs474.r-universe.dev` | [R](sdk/r.md) |
 
-No language on the list? The protocol is two calls; see [Raw HTTP](http.md).
-For agents there is an [MCP server](https://www.npmjs.com/package/veida-mcp).
+No language on the list? The anonymous protocol is two calls; see [Raw HTTP](http.md).
 
-Have a Veida account? The [Account API](account-api.md) is the same two calls with your API key:
-every model on the site, editing from your own photos, and on Plus, Pro and Max every picture uncounted.
+## Account API (`/api/v1` & OpenAI SDK)
+
+Have a Veida account? Use the standard OpenAPI 3.1 REST API (`https://veida.ai/api/v1`, compatible
+with the official OpenAI Python and Node SDKs) for all 14 live image models up to 4K, photo
+editing, and watermark-free output (unlimited on Plus, Pro and Max):
+
+- [Account API (/api/v1 & OpenAI SDK)](account-api.md) — quick start, OpenAI SDK examples, endpoints, async polling, and live model table
+- **Interactive API Reference:** [https://veida.ai/api-reference](https://veida.ai/api-reference?utm_source=readthedocs&utm_medium=docs) — browser playground & live OpenAPI 3.1 spec (`https://veida.ai/api/v1/openapi.json`)
+
+## MCP for AI agents
+
+- **Hosted remote MCP (recommended, no local process):** connect `https://veida.ai/api/mcp`
+  (Streamable HTTP) directly from Claude, ChatGPT, Cursor, Windsurf, VS Code, Cline, or Codex —
+  setup and tool reference at [https://veida.ai/mcp](https://veida.ai/mcp?utm_source=readthedocs&utm_medium=docs).
+- **Local npm package:** [`veida-mcp`](https://www.npmjs.com/package/veida-mcp) for local stdio setups.

@@ -1,5 +1,7 @@
 # Raw HTTP
 
+> **Have a Veida account or API key?** Use the standard OpenAPI 3.1 REST API (`/api/v1/*`, OpenAI SDK compatible) instead — see [Account API](account-api.md) or the Interactive API Reference at [https://veida.ai/api-reference](https://veida.ai/api-reference?utm_source=readthedocs&utm_medium=docs).
+
 Two calls, no key. Pick any string as the client id; a new one per image is what the clients do.
 
 ## 1. Submit
