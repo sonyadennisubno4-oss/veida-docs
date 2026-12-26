@@ -1,0 +1,21 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "Veida AI Docs",
+  "description": "Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card.",
+  "theme": {
+    "primary": "#2563EB"
+  },
+  "social": {
+    "github": "sonyadennisubno4-oss/veida-docs"
+  },
+  "sidebar": [
+    [
+      "Overview",
+      "/"
+    ],
+    [
+      "Hosted MCP Server",
+      "/mcp"
+    ]
+  ]
+}
